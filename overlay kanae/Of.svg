@@ -1,0 +1,16 @@
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="500" height="120">
+  <!-- Círculo -->
+  <circle cx="60" cy="60" r="50" stroke="#b88aff" stroke-width="6" fill="none"/>
+  
+  <!-- Logo estilizado -->
+  <circle cx="60" cy="60" r="12" fill="#b88aff"/>
+  <path d="M35 60c5-10 45-10 50 0-5 10-45 10-50 0z" stroke="#b88aff" stroke-width="4" fill="none"/>
+
+  <!-- Texto usuario -->
+  <text x="130" y="75" font-family="'Cinzel Decorative', 'UnifrakturCook', serif"
+        font-size="36" fill="#b88aff">
+    @k_kanaichaan
+  </text>
+</svg>

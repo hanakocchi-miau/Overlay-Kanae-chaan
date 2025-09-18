@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
+  <rect width="800" height="120" fill="none"/>
+  <!-- Ícono X -->
+  <path d="M18.244 2H21l-6.563 7.5L22 22h-5.684l-4.455-6.682L6.273 22H3.516l7.17-8.194L2 2h5.77l4.02 6.164L18.244 2zM16.844 20h1.785L7.07 4H5.203l11.641 16z"
+        fill="#b88aff"
+        transform="scale(4) translate(5,2)"/>
+  <!-- Texto -->
+  <text x="150" y="75" font-family="'UnifrakturCook', 'Cinzel Decorative', serif"
+        font-size="40" fill="#b88aff">
+    @hanakocchi___ / Slim Shady (Kanae)
+  </text>
+</svg>

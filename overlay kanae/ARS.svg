@@ -1,0 +1,16 @@
+
+svg xmlns=httpwww.w3.org2000svg viewBox=0 0 400 120 width=400 height=120
+  !-- Círculo --
+  circle cx=60 cy=60 r=50 stroke=#b88aff stroke-width=6 fill=none
+  
+  !-- Letra A gótica estilizada --
+  path d=M60 20 L35 100 L45 100 L55 75 L65 75 L75 100 L85 100 Z 
+        stroke=#b88aff stroke-width=4 fill=none
+  line x1=50 y1=65 x2=70 y2=65 stroke=#b88aff stroke-width=4
+
+  !-- Texto usuario --
+  text x=130 y=75 font-family='Cinzel Decorative', 'UnifrakturCook', serif
+        font-size=36 fill=#b88aff
+    Kanae-chaan
+  text
+svg

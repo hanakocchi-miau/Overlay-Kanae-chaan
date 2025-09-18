@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Overlay Chat Cam4</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://assets.userstyles.org/assets_packs/type=style/user_id=1883856/screenshot_9c09b26f-d8cc-4128-8dc9-5c4d8800b820.gif");
+  background-color: #cccccc;
+  backdrop-filter: opacity(60%);
+  background-blend-mode: auto;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+
+
+#chat {
+  width: 100%;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 10px;
+  box-sizing: border-box;
+  color: #fff;
+  opacity: 1.5;
+  font-size: 50px;
+  text-shadow: 2px 2px 4px black;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 10px 20px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 8px;
+}
+
+.username {
+  font-weight: bold;
+  color: #ffcc00;
+  margin-right: 5px;
+}
+</style>
+</head>
+<body>
+
+<script>
+const chatBox = document.getElementById("chat");
+
+
+function addMessage(user, text) {
+  const msg = document.createElement("div");
+  msg.className = "message";
+  msg.innerHTML = `<span class="username">${user}:</span> ${text}`;
+  chatBox.appendChild(msg);
+  chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+</script>
+
+</body>
+</html>
